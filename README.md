@@ -1,22 +1,29 @@
-# Full Stack Journal App with Next JS, React, Tailwind CSS, Prisma, Neon, Clerk, ArcJet, Shadcn UI Tutorial 🔥🔥
-## https://youtu.be/cYGAPVUtQ-U
+# Reflecta – Personal Journaling App
 
-![image](https://github.com/user-attachments/assets/8e4fbd95-40af-4496-a319-dd74d3954814)
+Reflecta is a minimal journaling web application that allows users to
+write, edit, and manage daily journal entries in a clean and distraction-free interface.
 
-### Make sure to create a `.env` file with following variables -
+## Features
+- Create, edit, and delete journal entries
+- Clean and responsive UI
+- Persistent storage
+- Simple and intuitive user experience
 
-```
-NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY=
-CLERK_SECRET_KEY=
+## Tech Stack
+- Frontend: React
+- Backend: Node.js / Express (if applicable)
+- Database: MongoDB / LocalStorage
+- Styling: CSS / Tailwind
 
-NEXT_PUBLIC_CLERK_SIGN_IN_URL=/sign-in
-NEXT_PUBLIC_CLERK_SIGN_UP_URL=/sign-up
-NEXT_PUBLIC_CLERK_AFTER_SIGN_IN_URL=/dashboard
-NEXT_PUBLIC_CLERK_AFTER_SIGN_UP_URL=/dashboard
+## Motivation
+This project was built to practice full-stack development concepts,
+state management, and clean UI design.
 
-DATABASE_URL=
+## Future Improvements
+- Tag-based filtering
+- Mood tracking
+- Search functionality
+- Dark mode
 
-PIXABAY_API_KEY=
-
-ARCJET_KEY=
-```
+## Author
+Tripti Yadav
