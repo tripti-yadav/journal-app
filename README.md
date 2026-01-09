@@ -24,6 +24,3 @@ state management, and clean UI design.
 - Mood tracking
 - Search functionality
 - Dark mode
-
-## Author
-Tripti Yadav
