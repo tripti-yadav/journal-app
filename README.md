@@ -1,4 +1,4 @@
-# Reflecta – Personal Journaling App
+# Reflect – Personal Journaling App
 
 Reflecta is a minimal journaling web application that allows users to
 write, edit, and manage daily journal entries in a clean and distraction-free interface.
